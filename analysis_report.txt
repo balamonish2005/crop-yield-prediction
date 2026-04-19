@@ -1,0 +1,31 @@
+INDIAN AGRICULTURE CROP PRODUCTION ANALYSIS
+============================================================
+Total records after cleaning: 572245
+Number of unique crops: 109
+Number of unique districts: 730
+Year range: 1997 to 2020
+
+Top 5 Crops by Production:
+Crop
+Coconut      3.121006e+13
+Sugarcane    7.294992e+11
+Rice         2.251012e+11
+Wheat        2.020559e+11
+Potato       6.355758e+10
+
+Top 5 States by Production:
+State_Name
+Kerala            1.306795e+13
+Tamil Nadu        7.817252e+12
+Karnataka         6.378143e+12
+Andhra Pradesh    2.624946e+12
+West Bengal       8.946684e+11
+
+Total Production by Season:
+Season
+Whole Year    3.178934e+13
+Kharif        5.661498e+11
+Rabi          3.170048e+11
+Winter        5.910990e+10
+Summer        2.449491e+10
+Autumn        8.520422e+09
